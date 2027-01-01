@@ -28,7 +28,7 @@ h1,h2,h3,dt,.brand,.soon{font-family:"Chakra Petch",Inter,sans-serif;line-height
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:56px 64px}
 .hero h1{font-size:clamp(2.4rem,5.2vw,4.1rem);font-weight:700;margin:0 0 22px}
 .lead{font-size:1.2rem;color:var(--muted);margin:0 0 30px;max-width:34em}
-.soon{display:inline-block;margin:0;background:var(--gold);color:#1b1304;font-weight:700;font-size:1.1rem;padding:14px 22px;border-radius:8px}
+.soon{text-decoration:none;display:inline-block;margin:0;background:var(--gold);color:#1b1304;font-weight:700;font-size:1.1rem;padding:14px 22px;border-radius:8px}
 .small{color:var(--muted);font-size:.95rem;margin:12px 0 0}
 .logo{width:100%;max-width:480px;justify-self:center}
 .map{margin-bottom:28px}
